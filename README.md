@@ -29,6 +29,8 @@ NOTES
   until your username is correct and your public repos have activity, and they are
   occasionally rate-limited. If they ever look broken, delete that section.
 - Color palette used throughout: 102A43 (navy), 155E75 (blue), 0F766E (teal).
+- Skill rows go from strongest color (primary focus) to muted grey (supporting), so
+  IT Support and Cybersecurity read first. Keep that order if you add skills.
 -->
 
 <div align="center">
@@ -38,10 +40,10 @@ NOTES
 *Troubleshooting problems, supporting reliable systems, and learning how security works behind the scenes.*
 
 <!-- LINK BADGES: replace each URL below. Delete any badge you don't need. -->
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/jhon-iberson-mari%C3%B1as-268b651b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ibersonmarinas@gmai.com"><img src="https://img.shields.io/badge/Email-Contact-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-View-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-Download-155E75?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+<a href="https://drive.google.com/file/d/1PUH2kL-KsFb9vua2hukwMY-AOyhu2nbV/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-Download-155E75?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 
 </div>
 
@@ -54,11 +56,11 @@ NOTES
 
 I’m a Computer Science graduate building a career in **IT support, infrastructure, networking, and cybersecurity operations**. I like troubleshooting problems, keeping systems reliable, and understanding how networks and security tools work behind the scenes.
 
-I also work with **Python, SQL, and data visualization**, and I’m open to roles where data analysis supports better technical and business decisions.
+My hands-on IT experience includes **break-fix work on HP, Dell, and Lenovo laptops**, hardware diagnostics, and system reimaging. My security and networking tool experience (Nmap, Wireshark, Kali Linux, Metasploitable, Cisco Packet Tracer) comes from academic labs. I also work with **Python, SQL, and data visualization**, and I’m open to roles where data analysis supports better technical and business decisions.
 
 - 🛠️ **Primary focus:** IT Support · Infrastructure · Networking · Cybersecurity
 - 📊 **Secondary focus:** Data Analytics (SQL, Python, Tableau, Excel)
-- 🔧 **Hands-on with:** Hardware diagnostics, system reimaging, Wireshark, Nmap, Kali Linux
+- 🔧 **Hands-on with:** Laptop break-fix (HP, Dell, Lenovo), hardware diagnostics, system reimaging, Wireshark, Nmap, Kali Linux
 
 ---
 
@@ -66,25 +68,29 @@ I also work with **Python, SQL, and data visualization**, and I’m open to role
 
 | Area | Skills & Tools |
 |---|---|
-| **IT Support & Infrastructure** | ![Windows](https://img.shields.io/badge/Windows-0F766E?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0F766E?style=flat-square&logo=linux&logoColor=white) ![Hardware Diagnostics](https://img.shields.io/badge/Hardware%20Diagnostics-0F766E?style=flat-square) ![System Reimaging](https://img.shields.io/badge/System%20Reimaging-0F766E?style=flat-square) ![Driver Updates](https://img.shields.io/badge/Driver%20Updates-0F766E?style=flat-square) ![Printers & Peripherals](https://img.shields.io/badge/Printers%20%26%20Peripherals-0F766E?style=flat-square) ![Routers](https://img.shields.io/badge/Routers-0F766E?style=flat-square) ![Ticket Support](https://img.shields.io/badge/Ticket%20Support%20%26%20Documentation-0F766E?style=flat-square) |
-| **Cybersecurity & Networking** | ![Wireshark](https://img.shields.io/badge/Wireshark-155E75?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-155E75?style=flat-square) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-155E75?style=flat-square&logo=kalilinux&logoColor=white) ![Metasploitable](https://img.shields.io/badge/Metasploitable-155E75?style=flat-square) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-155E75?style=flat-square&logo=cisco&logoColor=white) ![Network Fundamentals](https://img.shields.io/badge/Network%20Fundamentals-155E75?style=flat-square) ![Security Concepts](https://img.shields.io/badge/Security%20Concepts-155E75?style=flat-square) |
-| **Data & Databases** | ![SQL](https://img.shields.io/badge/SQL-0E7490?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-0E7490?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E7490?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-0E7490?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-0E7490?style=flat-square&logo=firebase&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-0E7490?style=flat-square&logo=microsoftexcel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-0E7490?style=flat-square&logo=tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-0E7490?style=flat-square&logo=python&logoColor=white) |
-| **Programming & Scripting** | ![Python](https://img.shields.io/badge/Python-475569?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-475569?style=flat-square&logo=gnubash&logoColor=white) ![Java](https://img.shields.io/badge/Java-475569?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-475569?style=flat-square&logo=csharp&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-475569?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-475569?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-475569?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-475569?style=flat-square&logo=php&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-475569?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-475569?style=flat-square&logo=css3&logoColor=white) |
-| **Development, Testing & Cloud** | ![Git](https://img.shields.io/badge/Git-64748B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-64748B?style=flat-square&logo=github&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-64748B?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-64748B?style=flat-square&logo=nextdotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20%28foundational%29-64748B?style=flat-square&logo=docker&logoColor=white) ![Apache JMeter](https://img.shields.io/badge/Apache%20JMeter-64748B?style=flat-square&logo=apachejmeter&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-64748B?style=flat-square&logo=jira&logoColor=white) ![AWS Academy](https://img.shields.io/badge/AWS%20Academy%20Training-64748B?style=flat-square&logo=amazonaws&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3%20%28foundational%29-64748B?style=flat-square) |
+| **IT Support & Infrastructure**<br><sub>Primary</sub> | ![Windows](https://img.shields.io/badge/Windows-0F766E?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0F766E?style=flat-square&logo=linux&logoColor=white) ![Break-Fix HP](https://img.shields.io/badge/Break--Fix-HP-0F766E?style=flat-square&logo=hp&logoColor=white) ![Break-Fix Dell](https://img.shields.io/badge/Break--Fix-Dell-0F766E?style=flat-square&logo=dell&logoColor=white) ![Break-Fix Lenovo](https://img.shields.io/badge/Break--Fix-Lenovo-0F766E?style=flat-square&logo=lenovo&logoColor=white) ![Hardware Diagnostics](https://img.shields.io/badge/Hardware%20Diagnostics-0F766E?style=flat-square) ![System Reimaging](https://img.shields.io/badge/System%20Reimaging-0F766E?style=flat-square) ![Driver Updates](https://img.shields.io/badge/Driver%20Updates-0F766E?style=flat-square) ![Printers & Peripherals](https://img.shields.io/badge/Printers%20%26%20Peripherals-0F766E?style=flat-square) ![Routers](https://img.shields.io/badge/Routers-0F766E?style=flat-square) ![Fingerprint Device Testing](https://img.shields.io/badge/Fingerprint%20Device%20Testing-0F766E?style=flat-square) ![AVR Testing](https://img.shields.io/badge/AVR%20Testing-0F766E?style=flat-square) ![Ticket Support](https://img.shields.io/badge/Ticket%20Support%20%26%20Documentation-0F766E?style=flat-square) |
+| **Cybersecurity & Networking**<br><sub>Primary</sub> | ![Wireshark](https://img.shields.io/badge/Wireshark-155E75?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-155E75?style=flat-square) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-155E75?style=flat-square&logo=kalilinux&logoColor=white) ![Metasploitable](https://img.shields.io/badge/Metasploitable-155E75?style=flat-square) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-155E75?style=flat-square&logo=cisco&logoColor=white) ![Network Fundamentals](https://img.shields.io/badge/Network%20Fundamentals-155E75?style=flat-square) ![Network Traffic Analysis](https://img.shields.io/badge/Network%20Traffic%20Analysis-155E75?style=flat-square) ![Security Concepts](https://img.shields.io/badge/Security%20Concepts-155E75?style=flat-square) |
+| **Data & Databases**<br><sub>Secondary</sub> | ![SQL](https://img.shields.io/badge/SQL-0E7490?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-0E7490?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E7490?style=flat-square&logo=postgresql&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-0E7490?style=flat-square&logo=microsoftexcel&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-0E7490?style=flat-square&logo=tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-0E7490?style=flat-square&logo=python&logoColor=white) ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-0E7490?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB%20%28basic%29-0E7490?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase%20%28basic%29-0E7490?style=flat-square&logo=firebase&logoColor=white) |
+| **Programming & Scripting**<br><sub>Supporting</sub> | ![Python](https://img.shields.io/badge/Python-475569?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-475569?style=flat-square&logo=gnubash&logoColor=white) ![Java](https://img.shields.io/badge/Java-475569?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-475569?style=flat-square&logo=csharp&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-475569?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-475569?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-475569?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-475569?style=flat-square&logo=php&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-475569?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-475569?style=flat-square&logo=css3&logoColor=white) |
+| **Development & Testing**<br><sub>Supporting</sub> | ![Git](https://img.shields.io/badge/Git-475569?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-475569?style=flat-square&logo=github&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-475569?style=flat-square&logo=nextdotjs&logoColor=white) ![Figma](https://img.shields.io/badge/Figma%20%28UI%2FUX%29-475569?style=flat-square&logo=figma&logoColor=white) ![Apache JMeter](https://img.shields.io/badge/Apache%20JMeter-475569?style=flat-square&logo=apachejmeter&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-475569?style=flat-square&logo=jira&logoColor=white) ![Agile Scrum SDLC](https://img.shields.io/badge/Agile%20%C2%B7%20Scrum%20%C2%B7%20SDLC-475569?style=flat-square) |
+| **Cloud & DevOps**<br><sub>Supporting</sub> | ![AWS Academy](https://img.shields.io/badge/AWS%20Academy%20Training-64748B?style=flat-square&logo=amazonaws&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3%20%28foundational%29-64748B?style=flat-square) ![Docker](https://img.shields.io/badge/Docker%20%28foundational%29-64748B?style=flat-square&logo=docker&logoColor=white) ![GitHub CI/CD](https://img.shields.io/badge/GitHub%20CI%2FCD-64748B?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel%20%28demo%20deployment%29-64748B?style=flat-square&logo=vercel&logoColor=white) |
+| **AI & Computer Vision**<br><sub>Academic project</sub> | ![YOLOv11](https://img.shields.io/badge/YOLOv11-64748B?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-64748B?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-64748B?style=flat-square&logo=opencv&logoColor=white) ![Grad-CAM](https://img.shields.io/badge/Grad--CAM-64748B?style=flat-square) ![Ultralytics](https://img.shields.io/badge/Ultralytics-64748B?style=flat-square) ![LabelImg](https://img.shields.io/badge/LabelImg-64748B?style=flat-square) |
 
-<sub>Skills reflect a mix of work experience, coursework, and self-directed learning. Depth varies by tool.</sub>
+<sub>Skills reflect work experience, academic labs and projects, and self-directed learning. Foundational and basic-level items are labeled; depth varies by tool.</sub>
 
 ---
 
 ## 💼 Experience
 
 ### IT / Technical Department Intern
-**Nexus Technologies** · ADD_INTERNSHIP_DATES · *Technical Support & IT Operations*
+**Nexus Technologies** · December 2025 – June 2026 · *Technical Support & IT Operations*
 
 - Ran hardware diagnostics and device power checks as part of everyday technical troubleshooting.
 - Performed system reimaging and driver updates.
 - Inspected hardware components and tested fingerprint devices.
 - Worked hands-on with routers, AVR units, printers, and multimedia equipment.
+- Performed break-fix troubleshooting and repairs on HP, Dell, and Lenovo laptops.
+
 
 ### Performance Testing: AFMBAI & SMAC Web Applications
 *Software Testing / Quality Assurance*
@@ -93,7 +99,7 @@ I also work with **Python, SQL, and data visualization**, and I’m open to role
 - Helped evaluate how the applications behaved under simulated workloads.
 - Gained practical exposure to load testing and to observing response behavior under test conditions.
 
-### Customer Service Representative / Buyer Service SME
+### Assistant Team Leader - CSR / Buyer Service SME
 **Foundever** · April 2024 – July 2024 · *TikTok Shop account*
 
 - Supported buyers with order-related questions and service concerns: about **90% non-voice (tickets)** and **10% voice**.
@@ -110,24 +116,19 @@ I also work with **Python, SQL, and data visualization**, and I’m open to role
 
 ---
 
-<!--
-OPTIONAL SECTION: uncomment once you have a write-up or repo to link.
-Even one lab would strengthen your IT Support / Cybersecurity positioning.
-
 ## 🔐 Security & Networking Labs
 
-### LAB_TITLE (example: Nmap scanning and Wireshark analysis in a Kali / Metasploitable lab)
-One sentence on the goal of the lab.
+Academic lab work from my Cybersecurity and Forensics specialization.
 
-- **What I did:** ...
-- **Takeaway:** ...
+- **Network scanning:** Used **Nmap** for network scanning exercises.
+- **Traffic analysis:** Used **Wireshark** to inspect and analyze network traffic.
+- **Security lab environments:** Worked with **Kali Linux** and **Metasploitable** in security labs.
+- **Network simulation:** Used **Cisco Packet Tracer** for networking exercises.
 
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-155E75?style=flat-square&logo=kalilinux&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-155E75?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-155E75?style=flat-square&logo=wireshark&logoColor=white) ![Metasploitable](https://img.shields.io/badge/Metasploitable-155E75?style=flat-square)
-
-[![View write-up](https://img.shields.io/badge/VIEW_WRITE--UP-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_LAB_URL)
+<!-- Optional: if you publish a lab write-up or repo, add a button here:
+[![View write-up](https://img.shields.io/badge/VIEW_WRITE--UP-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_LAB_URL) -->
 
 ---
--->
 
 ## 🚀 Featured Projects
 
@@ -137,9 +138,10 @@ One sentence on the goal of the lab.
 
 A computer vision system that classifies images and video frames as **fire**, **heavy smoke**, or **non-fire** to support the review of fire incident reports.
 
-- **My contribution:** Collected and annotated the dataset, trained and evaluated a fire and smoke detection model with YOLOv11, and applied Grad-CAM to show which image regions drove each prediction.
+- **My contribution:** Collected and prepared the image dataset, annotated images with LabelImg, processed video frames, trained and evaluated a YOLOv11m fire and smoke detection model, and applied Grad-CAM to show which image regions drove each prediction.
+- **Result:** Improved the model’s mAP@50 from **31% to 95%**.
 
-![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white) ![YOLOv11](https://img.shields.io/badge/YOLOv11-0F766E?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-0F766E?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-0F766E?style=flat-square&logo=opencv&logoColor=white) ![Grad-CAM](https://img.shields.io/badge/Grad--CAM-0F766E?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0F766E?style=flat-square&logo=python&logoColor=white) ![YOLOv11](https://img.shields.io/badge/YOLOv11-0F766E?style=flat-square) ![Ultralytics](https://img.shields.io/badge/Ultralytics-0F766E?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-0F766E?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-0F766E?style=flat-square&logo=opencv&logoColor=white) ![LabelImg](https://img.shields.io/badge/LabelImg-0F766E?style=flat-square) ![Grad-CAM](https://img.shields.io/badge/Grad--CAM-0F766E?style=flat-square)
 
 [![View repository](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_FIRED_REPO_URL)
 
@@ -147,10 +149,10 @@ A computer vision system that classifies images and video frames as **fire**, **
 
 A scholarship management web application concept that organizes applicant and administrator workflows.
 
-- **My contribution:** Worked on the administrator interface and user experience, built backend features and application workflows, and used GitHub for version control and team collaboration.
+- **My contribution:** Handled the administrator UI/UX, including the admin AI assistant interface, and contributed to backend development, application workflows, and GitHub CI/CD.
 - **Status:** Deployed as a Vercel demo; not adopted as a live production system.
 
-![Next.js](https://img.shields.io/badge/Next.js-0F766E?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0F766E?style=flat-square&logo=typescript&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-0F766E?style=flat-square&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=flat-square&logo=github&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0F766E?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0F766E?style=flat-square&logo=typescript&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-0F766E?style=flat-square&logo=figma&logoColor=white) ![GitHub CI/CD](https://img.shields.io/badge/GitHub%20CI%2FCD-0F766E?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-0F766E?style=flat-square&logo=vercel&logoColor=white)
 
 [![View repository](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_ISKOLAR_REPO_URL)
 
@@ -164,11 +166,11 @@ A scholarship management web application concept that organizes applicant and ad
 
 Digitizes barangay management processes and administrative workflows.
 
-- **My contribution:** ADD_802_CONTRIBUTION
-- **Tools:** ADD_802_STACK
+- **My contribution:** Contributed to full-stack development, working on both frontend interfaces and backend functionality, including application workflows and database integration
+- **Tools:**  Laravel · PHP · MySQL · Supabase · JavaScript · HTML5 · CSS3 · Blade · Tailwind CSS · Composer · Git · GitHub
 - **Focus:** Application development · Database management · Software engineering
 
-[![Repository](https://img.shields.io/badge/REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](YOUR_802_REPO_URL)
+[![Repository](https://img.shields.io/badge/REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Iberson09/PBL)
 
 </td>
 <td width="50%" valign="top">
@@ -177,8 +179,8 @@ Digitizes barangay management processes and administrative workflows.
 
 A web application for cafeteria ordering and management workflows.
 
-- **My contribution:** ADD_RAMS_CONTRIBUTION
-- **Tools:** ADD_RAMS_STACK
+- **My contribution:** Contributed primarily to full-stack development, building and integrating frontend components, backend features, and database-driven application workflows. Had limited involvement in deployment processes.
+- **Tools:** Laravel · PHP · MySQL · Supabase · JavaScript · HTML5 · CSS3 · Blade · Tailwind CSS · Composer · Git · GitHub
 - **Focus:** Web development · Database management · Application development
 
 [![Repository](https://img.shields.io/badge/REPOSITORY-181717?style=flat-square&logo=github&logoColor=white)](YOUR_RAMS_REPO_URL)
@@ -199,10 +201,10 @@ A web application for cafeteria ordering and management workflows.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=0F766E&icon_color=155E75&text_color=64748B&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=64748B&langs_count=6" alt="Most used repository languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Iberson09&show_icons=true&hide_border=true&bg_color=00000000&title_color=0F766E&icon_color=155E75&text_color=64748B&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iberson09&layout=compact&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=64748B&langs_count=6" alt="Most used repository languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=00000000&color=64748b&line=0F766E&point=155E75&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Iberson09&bg_color=00000000&color=64748b&line=0F766E&point=155E75&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -216,11 +218,11 @@ I’m happy to connect with people in **IT support, infrastructure, networking, 
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/jhon-iberson-mari%C3%B1as-268b651b4/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ibersonmarinas@gmai.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-475569?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/Iberson09"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-View-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="YOUR_RESUME_URL"><img src="https://img.shields.io/badge/Resume-Download-155E75?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+<a href="https://drive.google.com/file/d/1PUH2kL-KsFb9vua2hukwMY-AOyhu2nbV/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-Download-155E75?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,55:155E75,100:102A43&height=110&section=footer" width="100%" alt="" />
 
